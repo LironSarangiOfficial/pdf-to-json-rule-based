@@ -1,0 +1,104 @@
+{
+  "arch": "rf-detr-large",
+  "task": "layout",
+  "weights": "rfdetr_layout.pth",
+  "resolution": 448,
+  "positional_encoding_size": 44,
+  "categories": [
+    {
+      "id": 1,
+      "name": "Bibliography",
+      "supercategory": "none"
+    },
+    {
+      "id": 2,
+      "name": "Blank-Page",
+      "supercategory": "none"
+    },
+    {
+      "id": 3,
+      "name": "Caption",
+      "supercategory": "none"
+    },
+    {
+      "id": 4,
+      "name": "Chemical-Block",
+      "supercategory": "none"
+    },
+    {
+      "id": 5,
+      "name": "Code-Block",
+      "supercategory": "none"
+    },
+    {
+      "id": 6,
+      "name": "Complex-Block",
+      "supercategory": "none"
+    },
+    {
+      "id": 7,
+      "name": "Diagram",
+      "supercategory": "none"
+    },
+    {
+      "id": 8,
+      "name": "Equation-Block",
+      "supercategory": "none"
+    },
+    {
+      "id": 9,
+      "name": "Figure",
+      "supercategory": "none"
+    },
+    {
+      "id": 10,
+      "name": "Footnote",
+      "supercategory": "none"
+    },
+    {
+      "id": 11,
+      "name": "Form",
+      "supercategory": "none"
+    },
+    {
+      "id": 12,
+      "name": "Image",
+      "supercategory": "none"
+    },
+    {
+      "id": 13,
+      "name": "List-Group",
+      "supercategory": "none"
+    },
+    {
+      "id": 14,
+      "name": "Page-Footer",
+      "supercategory": "none"
+    },
+    {
+      "id": 15,
+      "name": "Page-Header",
+      "supercategory": "none"
+    },
+    {
+      "id": 16,
+      "name": "Section-Header",
+      "supercategory": "none"
+    },
+    {
+      "id": 17,
+      "name": "Table",
+      "supercategory": "none"
+    },
+    {
+      "id": 18,
+      "name": "Table-Of-Contents",
+      "supercategory": "none"
+    },
+    {
+      "id": 19,
+      "name": "Text",
+      "supercategory": "none"
+    }
+  ]
+}
